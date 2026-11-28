@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/news-image-20261128/WV629/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![reward](https://make.fun/badge/news-image-20261128/WV629/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
-One poster for the world's news of Saturday 28 November 2026: 36 dated
+One poster for the world's news of Saturday 28 November 2026: 43 dated
 stories across 11 regions. Three hero stories with large drawn scenes, a
-numbers ribbon, ten cards each with its own bold visual, twenty-three
+numbers ribbon, ten cards each with its own bold visual, thirty
 briefs, a world map with numbered pins, a date check and a confidence key.
 Drawn entirely in code with Pillow; the story list with sources is in
 NEWS.md.

@@ -1,12 +1,25 @@
 # Saturday 28 November 2026 — the story list
 
-36 dated stories from 11 regions. Every item happened or was first
+43 dated stories from 11 regions. Every item happened or was first
 reported on Saturday 28 November 2026, and each one carries its source
 on the poster itself.
 
+## v2 changes (evening update)
+- Kunar toll corrected to 10 killed / ~110 hurt (BBC / NPR / CBC day-end
+  count, up from the early 7 / 97 wire).
+- New mid card: Myanmar wedding airstrike, ~20 dead (Al Jazeera).
+- Kyiv card now notes nine killed in Ukraine.
+- New briefs, all verified 28 Nov 2026: EU leaders fail to agree on the
+  2028-2034 budget (CNBC); UK energy bills to rise 26% in January (BBC);
+  Baghdad moves to control Kurdish oil and borders (MEE); Denisovan remains
+  found in southern China (Phys.org); Lula picks banker Trabuco as finance
+  minister (La Nación); US Air Force cloud platform reportedly hacked
+  (Reuters); Rahul Gandhi calls the 850-seat Lok Sabha plan an "escape
+  plan" (The Hindu — moved from mid card to briefs to make room for Myanmar).
+
 ## The three heroes
-1. Kunar, Afghanistan — A blast beside a middle school kills 7 pupils and
-   injures 97. (AP / Reuters, CONFIRMED)
+1. Kunar, Afghanistan — A blast beside a middle school kills 10 pupils and
+   injures about 110. (BBC / NPR, CONFIRMED)
 2. Taiwan — Local elections across 22 cities and counties while China sends
    33 warplanes and 8 warships around the island. (Reuters / AP, CONFIRMED)
 3. Melbourne — Labor loses Victoria after 12 years; Jess Wilson is set to
@@ -34,12 +47,12 @@ verdict · 7 pupils killed in the Kunar blast · 97 injured in the Kunar blast.
     final polls. (Reuters, REPORTED)
 11. Christchurch — India crumble to 116 for 6 in the second Test.
     (The Hindu, CONFIRMED)
-12. New Delhi — Rahul Gandhi calls the 850-seat Lok Sabha plan an "escape
-    plan". (The Hindu, REPORTED)
+12. Myanmar — An airstrike on a wedding venue kills about 20, including
+    children. (Al Jazeera, REPORTED)
 13. Jerusalem — Netanyahu offers a rotating premiership, with Eisenkot
     going first. (WION, REPORTED)
 
-## Briefs, 14 to 36
+## Briefs, 14 to 43
 14. A Peruvian helicopter crash kills 8 in the VRAEM valley. (One Turn)
 15. Uganda starts Africa's first mRNA Ebola vaccine trial. (One Turn)
 16. The UK pensions department confirms a cyber attack. (WION)
@@ -62,7 +75,14 @@ verdict · 7 pupils killed in the Kunar blast · 97 injured in the Kunar blast.
 33. Hamas says continued Gaza killings are unacceptable under the ceasefire. (Wire)
 34. Israeli strikes hit southern Lebanon. (Wire)
 35. Haiti hails Bukele as his troops fight the gangs. (NYT)
-36. Russia halts buckwheat exports for six months. (Wire)
+36. Rahul Gandhi calls the 850-seat Lok Sabha plan an "escape plan". (The Hindu)
+37. EU leaders fail to agree on the 2028-2034 budget. (CNBC)
+38. UK energy bills will rise 26% in January. (BBC)
+39. Baghdad moves to control Kurdish oil and borders. (MEE)
+40. Denisovan remains are found in southern China. (Phys.org)
+41. Lula picks banker Trabuco as finance minister. (La Nación)
+42. The US Air Force cloud platform is reportedly hacked. (Reuters)
+43. Russia halts buckwheat exports for six months. (Wire)
 
 ## DATE CHECK — kept out on purpose (not 28 November)
 - The NZ final count: the coalition loses its majority — Fri 27 Nov
