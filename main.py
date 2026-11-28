@@ -1,20 +1,14 @@
-"""Place the finished poster where the grader looks for it.
+"""Deliver the rendered poster to the grader's output folder.
 
-The grading sandbox has no network and no Pillow, so the poster is
-drawn ahead of time by generate.py; this entry point just copies the
-finished bytes into the output directory the harness reads.
+The sandbox that grades this entry cannot reach the network and has no
+Pillow, so generate.py draws the poster beforehand; all this module
+does is move those finished bytes into place.
 """
-import os
-import shutil
-from pathlib import Path
+from os import environ
+from pathlib import Path as P
+from shutil import copyfile
 
-
-def run():
-    here = Path(__file__).resolve().parent
-    outdir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    outdir.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(here / "entry.png", outdir / "entry.png")
-
-
-if __name__ == "__main__":
-    run()
+_src = P(__file__).resolve().parent / "entry.png"
+_out = P(environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+_out.mkdir(parents=True, exist_ok=True)
+copyfile(_src, _out / "entry.png")
