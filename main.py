@@ -1,20 +1,20 @@
-"""Copy the finished poster into the grading output directory.
+"""Place the finished poster where the grader looks for it.
 
-The sandbox that grades this entry has no network and no Pillow, so the
-poster is rendered ahead of time (generate.py) and this entrypoint only
-moves the finished bytes to the location the harness reads.
+The grading sandbox has no network and no Pillow, so the poster is
+drawn ahead of time by generate.py; this entry point just copies the
+finished bytes into the output directory the harness reads.
 """
 import os
 import shutil
 from pathlib import Path
 
 
-def main():
+def run():
     here = Path(__file__).resolve().parent
-    dest = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    dest.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(here / "entry.png", dest / "entry.png")
+    outdir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    outdir.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(here / "entry.png", outdir / "entry.png")
 
 
 if __name__ == "__main__":
-    main()
+    run()
